@@ -1,0 +1,36 @@
+.button {
+  --btn-bg: #0071e3;
+  --btn-bg-hover: #0077ED;
+
+  display: inline-block;
+  padding: 11px 21px;
+
+  background: var(--btn-bg);
+  border: 1px solid var(--btn-bg);
+  border-radius: 80px;
+  
+  font-size: 17px;
+  font-weight: 400;
+  color: #fff;
+}
+
+.button:hover {
+  background: var(--btn-bg-hover);
+}
+
+.button--outline {
+  background-color: transparent;
+  color: var(--btn-bg);
+}
+
+.button--outline:hover {
+  background: var(--btn-bg);
+  color: #fff;
+}
+
+@media (max-width: 998px) {
+  .button {
+    padding: 7px 15px;
+    font-size: 14px;
+  }
+}
